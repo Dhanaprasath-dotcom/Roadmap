@@ -1,75 +1,68 @@
 # AI/ML Engineer — 2027 Career Roadmap
 
-[← Back to all AI & Machine Learning careers](../README.md)
+[← Back to all AI & ML careers](../README.md)
 
 ## About this role
-
 - **Role:** AI/ML Engineer
 - **What this role does:** Designs, trains and deploys machine-learning models that learn patterns from data and make predictions.
-- **Career objective:** Turn raw data into reliable prediction and decision systems such as recommendations, demand forecasts and risk detection.
+- **Career objective:** Build reliable prediction and recommendation systems from real datasets.
 
 ## Skills required
-
-- Python
-- NumPy
-- pandas
-- statistics
-- linear algebra
-- scikit-learn
-- model evaluation
-- PyTorch or TensorFlow
-- SQL
-- Git
-- APIs.
+- **Python**
+- **NumPy**
+- **pandas**
+- **SQL**
+- **statistics**
+- **linear algebra**
+- **scikit-learn**
+- **PyTorch**
+- **model evaluation**
+- **Git and APIs.**
 
 ## Step-by-step learning roadmap
 
-### Phase 1 — Python and data foundations
-- Python syntax, functions, OOP, NumPy, pandas, data cleaning, plotting and Git.
+### Phase 1 — Programming and foundations
+- Python, pandas and data cleaning
 
-### Phase 2 — Math and statistics
-- Descriptive statistics, probability, distributions, vectors, matrices, derivatives and gradient descent.
+### Phase 2 — Core role concepts
+- Regression, classification, clustering and feature engineering
 
-### Phase 3 — Core machine learning
-- Regression, classification, clustering, feature engineering, train/test split, cross-validation and pipelines.
+### Phase 3 — Maths / tools / model foundations
+- Statistics, probability, linear algebra and gradient descent
 
-### Phase 4 — Deep learning and model quality
-- Neural networks, PyTorch or TensorFlow, overfitting, regularisation, precision, recall, F1 and ROC-AUC.
+### Phase 4 — Advanced techniques
+- Deep learning, neural networks and PyTorch
 
-### Phase 5 — Deployment and real project
-- Build a prediction API with FastAPI or Flask, save models, use Docker basics and track experiments.
+### Phase 5 — Real application and deployment
+- Model evaluation, deployment API and experiment tracking
 
-### Phase 6 — Portfolio and job preparation
-- Polish two projects, write clear READMEs, practise SQL/Python/ML questions and explain model trade-offs.
+### Phase 6 — Portfolio and career preparation
+- Portfolio, interview practice and model explanation
 
 ## Practical projects
-
 - House-price prediction
-- customer-churn prediction
-- tourism-place recommendation or demand forecasting.
+- customer churn prediction
+- tourism recommendation model
 
 ## Six-month learning schedule
-
 | Month | Focus | Monthly outcome |
 |---|---|---|
-| 1 | Python and data foundations | Python syntax, functions, OOP, NumPy, pandas, data cleaning, plotting and Git. |
-| 2 | Math and statistics | Descriptive statistics, probability, distributions, vectors, matrices, derivatives and gradient descent. |
-| 3 | Core machine learning | Regression, classification, clustering, feature engineering, train/test split, cross-validation and pipelines. |
-| 4 | Deep learning and model quality | Neural networks, PyTorch or TensorFlow, overfitting, regularisation, precision, recall, F1 and ROC-AUC. |
-| 5 | Deployment and real project | Build a prediction API with FastAPI or Flask, save models, use Docker basics and track experiments. |
-| 6 | Portfolio and job preparation | Polish two projects, write clear READMEs, practise SQL/Python/ML questions and explain model trade-offs. |
+| 1 | Programming and foundations | Python, pandas and data cleaning |
+| 2 | Core role concepts | Regression, classification, clustering and feature engineering |
+| 3 | Maths / tools / model foundations | Statistics, probability, linear algebra and gradient descent |
+| 4 | Advanced techniques | Deep learning, neural networks and PyTorch |
+| 5 | Real application and deployment | Model evaluation, deployment API and experiment tracking |
+| 6 | Portfolio and career preparation | Portfolio, interview practice and model explanation |
 
 ## Fresher career target
+- **Target roles:** Junior Machine Learning Engineer, AI/ML Engineer, Applied ML Developer.
+- **Portfolio goal:** Complete at least two practical projects and publish source code, setup instructions, results and limitations on GitHub.
+- **Interview preparation:** Practise role fundamentals and explain the problem, approach, result and trade-offs in each project.
 
-- **Target roles:** Junior Machine Learning Engineer, AI/ML Engineer or Applied ML Developer.
-- **Portfolio goal:** Complete at least two role-relevant projects and publish the code, setup steps, results and limitations on GitHub.
-- **Interview preparation:** Practise Python/SQL or role-specific fundamentals, explain your projects clearly and solve beginner-level practical problems.
-
-## Recommended study routine
-
-- Study the main topic for 60–90 minutes.
+## Study routine
+- Study the topic for 60–90 minutes.
 - Spend 45–60 minutes coding or practising.
-- Keep short notes and push working code to GitHub every week.
-- Build projects yourself; use AI tools to explain and review code, not to replace understanding.
+- Write short notes and update GitHub weekly.
+- Use AI tools to understand and review code; do not skip understanding the fundamentals.
 
-*This is a beginner learning path, not a job guarantee. Check current job descriptions and adapt tools to the roles you apply for.*
+*This is a learning guide, not a job guarantee. Compare current job descriptions before applying.*
