@@ -1,58 +1,66 @@
-# Robotics Engineer — 2027 Learning Roadmap
+# Robotics & AI Engineer — 2027 Career Roadmap
 
-[← Back to all 15 technology careers](../README.md)
+[← Back to all AI & ML careers](../README.md)
 
-<p align="center"><img src="../Images/robotics-engineer.svg" alt="Robotics Engineer" width="520"></p>
+## About this role
+- **Role:** Robotics & AI Engineer
+- **What this role does:** Combines software, sensors, control systems and AI to help robots perceive and act.
+- **Career objective:** Build autonomous or assisted machines that sense environments and perform tasks safely.
 
-> Develops software and systems that help robots sense and act.
+## Skills required
+- **Python**
+- **C++ basics**
+- **maths**
+- **physics**
+- **sensors**
+- **control systems**
+- **ROS 2**
+- **Linux and computer vision.**
 
-## 1. What is this technology?
+## Step-by-step learning roadmap
 
-A Robotics Engineer combines software, electronics, sensors, mechanics and control to build machines that interact with the physical world.
+### Phase 1 — Programming and foundations
+- Python, C++ basics, algebra and physics
 
-## 2. Why is it used?
+### Phase 2 — Core role concepts
+- Electronics, motors, cameras and sensor readings
 
-Robotics is used in manufacturing, logistics, agriculture, healthcare and research.
+### Phase 3 — Maths / tools / model foundations
+- Kinematics, feedback control and ROS 2 concepts
 
-## 3. What should a fresher learn first?
+### Phase 4 — Advanced techniques
+- Simulation, mapping and computer vision
 
-Build foundations in mathematics, physics, programming and basic electronics. Choose software, controls or hardware as an initial focus.
+### Phase 5 — Real application and deployment
+- Navigation, obstacle avoidance and system integration
 
-## 4. Languages and tools
+### Phase 6 — Portfolio and career preparation
+- Demo, documentation and robotics interview preparation
 
-- **Languages:** Python and C++.
-- **Tools:** Arduino or Raspberry Pi, Git, basic sensors, simulation tools such as ROS 2 and Gazebo.
+## Practical projects
+- ROS 2 simulated delivery robot
+- object-following demo
+- obstacle avoidance
 
-## 5. Step-by-step learning order
+## Six-month learning schedule
+| Month | Focus | Monthly outcome |
+|---|---|---|
+| 1 | Programming and foundations | Python, C++ basics, algebra and physics |
+| 2 | Core role concepts | Electronics, motors, cameras and sensor readings |
+| 3 | Maths / tools / model foundations | Kinematics, feedback control and ROS 2 concepts |
+| 4 | Advanced techniques | Simulation, mapping and computer vision |
+| 5 | Real application and deployment | Navigation, obstacle avoidance and system integration |
+| 6 | Portfolio and career preparation | Demo, documentation and robotics interview preparation |
 
-1. Learn Python or C++ and version control.
-2. Study vectors, trigonometry, physics and basic circuits.
-3. Understand motors, sensors and microcontrollers.
-4. Learn feedback control and simple motion planning.
-5. Practise robot simulation and ROS 2 concepts.
-6. Integrate sensing, control and safety into a small system.
+## Fresher career target
+- **Target roles:** Junior Robotics Software Engineer, Robotics AI Developer, ROS Developer.
+- **Portfolio goal:** Complete at least two practical projects and publish source code, setup instructions, results and limitations on GitHub.
+- **Interview preparation:** Practise role fundamentals and explain the problem, approach, result and trade-offs in each project.
 
-## 6. Practical projects
+## Study routine
+- Study the topic for 60–90 minutes.
+- Spend 45–60 minutes coding or practising.
+- Write short notes and update GitHub weekly.
+- Use AI tools to understand and review code; do not skip understanding the fundamentals.
 
-- Build a sensor-based obstacle alert or line-following prototype.
-- Simulate a robot that navigates between waypoints.
-
-For every project, add a README, screenshots or a short demo, setup instructions and a note explaining what you learned.
-
-## 7. Essential now vs. learn later
-
-**Essential for a beginner**
-Programming, maths, sensors, electronics basics, debugging and safety.
-
-**Can be learned later**
-Advanced SLAM, computer vision, motion planning research and specialised robot hardware.
-
-## 8. Career preparation for 2027
-
-Show a working prototype or simulation, source code, wiring/architecture diagram and a short demonstration. Explain failures and safety limits.
-
-Before applying, compare your skills with current fresher job descriptions in your target location. Tailor your resume to the role and be ready to explain your own project decisions.
-
----
-
-[← Back to Top Technology Jobs in 2027](../README.md)
+*This is a learning guide, not a job guarantee. Compare current job descriptions before applying.*
