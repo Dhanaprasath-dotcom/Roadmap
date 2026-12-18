@@ -1,5 +1,9 @@
 # Full Stack Developer Roadmap — 2027
 
+<p align="center"><img src="Images/full-stack-developer.svg" alt="Full Stack Developer" width="520"></p>
+
+[← Back to all 15 technology careers](README.md)
+
 **Goal:** Learn how to build, test and deploy a complete web application from the first screen to the database.
 
 This is a study guide, not a list of every technology. Follow the stages in order. Finish the small task at each stage before moving on.
