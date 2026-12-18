@@ -27,7 +27,7 @@ Choose one target career and open its role-specific learning roadmap. Each guide
    - [Open More](roles/computer-vision-engineer.md)
 
 9. **Robotics & AI Engineer** — Combines software, sensors, control systems and AI to help robots perceive and act in the physical world.
-   - [Open More](roles/robotics-ai-engineer.md)
+   - [Open More](roles/robotics-engineer.md)
 
 10. **AI Research Engineer** — Implements and tests new AI methods, reproduces research results and helps improve model performance.
    - [Open More](roles/ai-research-engineer.md)
