@@ -1,58 +1,75 @@
-# AI/ML Engineer — 2027 Learning Roadmap
+# AI/ML Engineer — 2027 Career Roadmap
 
-[← Back to all 15 technology careers](../README.md)
+[← Back to all AI & Machine Learning careers](../README.md)
 
-<p align="center"><img src="../Images/ai-ml-engineer.svg" alt="AI/ML Engineer" width="520"></p>
+## About this role
 
-> Builds machine-learning systems that learn from data and make predictions.
+- **Role:** AI/ML Engineer
+- **What this role does:** Designs, trains and deploys machine-learning models that learn patterns from data and make predictions.
+- **Career objective:** Turn raw data into reliable prediction and decision systems such as recommendations, demand forecasts and risk detection.
 
-## 1. What is this technology?
+## Skills required
 
-An AI/ML Engineer prepares data, trains models, evaluates their quality and integrates them into software.
+- Python
+- NumPy
+- pandas
+- statistics
+- linear algebra
+- scikit-learn
+- model evaluation
+- PyTorch or TensorFlow
+- SQL
+- Git
+- APIs.
 
-## 2. Why is it used?
+## Step-by-step learning roadmap
 
-Used for recommendations, forecasting, classification, fraud detection and intelligent features.
+### Phase 1 — Python and data foundations
+- Python syntax, functions, OOP, NumPy, pandas, data cleaning, plotting and Git.
 
-## 3. What should a fresher learn first?
+### Phase 2 — Math and statistics
+- Descriptive statistics, probability, distributions, vectors, matrices, derivatives and gradient descent.
 
-Start with Python, basic mathematics, statistics and problem-solving. Learn how datasets are represented and cleaned.
+### Phase 3 — Core machine learning
+- Regression, classification, clustering, feature engineering, train/test split, cross-validation and pipelines.
 
-## 4. Languages and tools
+### Phase 4 — Deep learning and model quality
+- Neural networks, PyTorch or TensorFlow, overfitting, regularisation, precision, recall, F1 and ROC-AUC.
 
-- **Languages:** Python; SQL basics.
-- **Tools:** Jupyter Notebook, NumPy, pandas, Matplotlib, scikit-learn; later PyTorch or TensorFlow and Git.
+### Phase 5 — Deployment and real project
+- Build a prediction API with FastAPI or Flask, save models, use Docker basics and track experiments.
 
-## 5. Step-by-step learning order
+### Phase 6 — Portfolio and job preparation
+- Polish two projects, write clear READMEs, practise SQL/Python/ML questions and explain model trade-offs.
 
-1. Python fundamentals, functions, lists, dictionaries and files.
-2. Math foundations: algebra, probability, statistics and vectors.
-3. NumPy, pandas, data cleaning and visualisation.
-4. Supervised and unsupervised learning with scikit-learn.
-5. Train/test split, metrics, overfitting and model evaluation.
-6. Build a small API or application that uses a trained model.
+## Practical projects
 
-## 6. Practical projects
+- House-price prediction
+- customer-churn prediction
+- tourism-place recommendation or demand forecasting.
 
-- Predict house prices or another numeric value using a public dataset.
-- Classify messages or reviews and explain precision, recall and limitations.
+## Six-month learning schedule
 
-For every project, add a README, screenshots or a short demo, setup instructions and a note explaining what you learned.
+| Month | Focus | Monthly outcome |
+|---|---|---|
+| 1 | Python and data foundations | Python syntax, functions, OOP, NumPy, pandas, data cleaning, plotting and Git. |
+| 2 | Math and statistics | Descriptive statistics, probability, distributions, vectors, matrices, derivatives and gradient descent. |
+| 3 | Core machine learning | Regression, classification, clustering, feature engineering, train/test split, cross-validation and pipelines. |
+| 4 | Deep learning and model quality | Neural networks, PyTorch or TensorFlow, overfitting, regularisation, precision, recall, F1 and ROC-AUC. |
+| 5 | Deployment and real project | Build a prediction API with FastAPI or Flask, save models, use Docker basics and track experiments. |
+| 6 | Portfolio and job preparation | Polish two projects, write clear READMEs, practise SQL/Python/ML questions and explain model trade-offs. |
 
-## 7. Essential now vs. learn later
+## Fresher career target
 
-**Essential for a beginner**
-Python, data preparation, model evaluation, SQL basics, Git and the ability to explain model limitations.
+- **Target roles:** Junior Machine Learning Engineer, AI/ML Engineer or Applied ML Developer.
+- **Portfolio goal:** Complete at least two role-relevant projects and publish the code, setup steps, results and limitations on GitHub.
+- **Interview preparation:** Practise Python/SQL or role-specific fundamentals, explain your projects clearly and solve beginner-level practical problems.
 
-**Can be learned later**
-Deep learning, distributed training, advanced MLOps and research papers.
+## Recommended study routine
 
-## 8. Career preparation for 2027
+- Study the main topic for 60–90 minutes.
+- Spend 45–60 minutes coding or practising.
+- Keep short notes and push working code to GitHub every week.
+- Build projects yourself; use AI tools to explain and review code, not to replace understanding.
 
-Create two well-documented projects, publish reproducible notebooks, explain your evaluation choices and practise Python, SQL and basic ML interview questions.
-
-Before applying, compare your skills with current fresher job descriptions in your target location. Tailor your resume to the role and be ready to explain your own project decisions.
-
----
-
-[← Back to Top Technology Jobs in 2027](../README.md)
+*This is a beginner learning path, not a job guarantee. Check current job descriptions and adapt tools to the roles you apply for.*
