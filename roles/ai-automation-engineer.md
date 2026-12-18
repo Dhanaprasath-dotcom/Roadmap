@@ -1,58 +1,68 @@
-# AI Automation Engineer — 2027 Learning Roadmap
+# AI Automation Engineer — 2027 Career Roadmap
 
-[← Back to all 15 technology careers](../README.md)
+[← Back to all AI & ML careers](../README.md)
 
-<p align="center"><img src="../Images/ai-automation-engineer.svg" alt="AI Automation Engineer" width="520"></p>
+## About this role
+- **Role:** AI Automation Engineer
+- **What this role does:** Connects AI models, APIs and workflow tools to automate repetitive tasks with human oversight.
+- **Career objective:** Reduce manual work in support, operations and document processing while retaining control and auditability.
 
-> Connects AI, APIs and workflow tools to automate repeatable work.
+## Skills required
+- **Python**
+- **REST APIs**
+- **webhooks**
+- **JSON**
+- **LLM APIs**
+- **workflow tools**
+- **SQL**
+- **validation**
+- **retries**
+- **security and logging.**
 
-## 1. What is this technology?
+## Step-by-step learning roadmap
 
-An AI Automation Engineer designs workflows that combine business rules, APIs, language models and human approval.
+### Phase 1 — Programming and foundations
+- Python scripting, JSON, HTTP and APIs
 
-## 2. Why is it used?
+### Phase 2 — Core role concepts
+- Map manual processes into triggers, steps and decisions
 
-Used to reduce repetitive work such as classifying requests, preparing summaries and routing tasks.
+### Phase 3 — Maths / tools / model foundations
+- Integrate AI model APIs and validate structured output
 
-## 3. What should a fresher learn first?
+### Phase 4 — Advanced techniques
+- Workflow tools, webhooks and database connections
 
-Learn Python or JavaScript, APIs, JSON, webhooks and basic workflow logic before adding AI.
+### Phase 5 — Real application and deployment
+- Retries, logging, approvals, privacy and failure handling
 
-## 4. Languages and tools
+### Phase 6 — Portfolio and career preparation
+- Build two automations, measure value and prepare portfolio
 
-- **Languages:** Python or JavaScript.
-- **Tools:** HTTP/API clients, workflow automation platforms, Git, databases, logging and an LLM API.
+## Practical projects
+- Invoice extraction with approval
+- customer enquiry routing
+- review summarisation workflow
 
-## 5. Step-by-step learning order
+## Six-month learning schedule
+| Month | Focus | Monthly outcome |
+|---|---|---|
+| 1 | Programming and foundations | Python scripting, JSON, HTTP and APIs |
+| 2 | Core role concepts | Map manual processes into triggers, steps and decisions |
+| 3 | Maths / tools / model foundations | Integrate AI model APIs and validate structured output |
+| 4 | Advanced techniques | Workflow tools, webhooks and database connections |
+| 5 | Real application and deployment | Retries, logging, approvals, privacy and failure handling |
+| 6 | Portfolio and career preparation | Build two automations, measure value and prepare portfolio |
 
-1. Map a manual process and define its inputs, outputs and rules.
-2. Learn programming, JSON, HTTP requests and webhooks.
-3. Build a deterministic workflow without AI first.
-4. Add an AI step for classification, extraction or summarisation.
-5. Add validation, retries, logs, permissions and human approval.
-6. Measure accuracy, time saved, cost and failure rates.
+## Fresher career target
+- **Target roles:** Junior AI Automation Engineer, Intelligent Automation Developer, Workflow AI Engineer.
+- **Portfolio goal:** Complete at least two practical projects and publish source code, setup instructions, results and limitations on GitHub.
+- **Interview preparation:** Practise role fundamentals and explain the problem, approach, result and trade-offs in each project.
 
-## 6. Practical projects
+## Study routine
+- Study the topic for 60–90 minutes.
+- Spend 45–60 minutes coding or practising.
+- Write short notes and update GitHub weekly.
+- Use AI tools to understand and review code; do not skip understanding the fundamentals.
 
-- Automate incoming support requests with categories and human review.
-- Create a workflow that extracts place information from submissions and flags uncertain fields for approval.
-
-For every project, add a README, screenshots or a short demo, setup instructions and a note explaining what you learned.
-
-## 7. Essential now vs. learn later
-
-**Essential for a beginner**
-Programming basics, APIs, workflow design, validation, logging, security and human-in-the-loop controls.
-
-**Can be learned later**
-Complex multi-agent systems, autonomous tool use and large enterprise orchestration.
-
-## 8. Career preparation for 2027
-
-Demonstrate a real workflow, show before/after results and explain how errors are caught. Employers value reliable automation more than a flashy prompt demo.
-
-Before applying, compare your skills with current fresher job descriptions in your target location. Tailor your resume to the role and be ready to explain your own project decisions.
-
----
-
-[← Back to Top Technology Jobs in 2027](../README.md)
+*This is a learning guide, not a job guarantee. Compare current job descriptions before applying.*
