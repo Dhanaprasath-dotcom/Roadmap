@@ -1,58 +1,66 @@
-# Data Scientist — 2027 Learning Roadmap
+# Data Scientist — 2027 Career Roadmap
 
-[← Back to all 15 technology careers](../README.md)
+[← Back to all AI & ML careers](../README.md)
 
-<p align="center"><img src="../Images/data-scientist.svg" alt="Data Scientist" width="520"></p>
+## About this role
+- **Role:** Data Scientist
+- **What this role does:** Uses statistics, experiments and machine learning to discover patterns and answer business questions.
+- **Career objective:** Predict outcomes and measure whether a product or decision is working.
 
-> Uses statistics and data analysis to answer practical questions.
+## Skills required
+- **Python**
+- **SQL**
+- **statistics**
+- **probability**
+- **pandas**
+- **visualisation**
+- **scikit-learn**
+- **experimentation and communication.**
 
-## 1. What is this technology?
+## Step-by-step learning roadmap
 
-A Data Scientist explores datasets, finds patterns, tests hypotheses and communicates evidence to help decisions.
+### Phase 1 — Programming and foundations
+- Python, SQL and spreadsheet analysis
 
-## 2. Why is it used?
+### Phase 2 — Core role concepts
+- Statistics, probability and exploratory data analysis
 
-Used for customer analysis, forecasting, experimentation, product improvement and risk analysis.
+### Phase 3 — Maths / tools / model foundations
+- Visualisation and communicating insights
 
-## 3. What should a fresher learn first?
+### Phase 4 — Advanced techniques
+- Regression, classification, clustering and evaluation
 
-Begin with statistics, spreadsheet literacy, Python and SQL. Focus on asking clear questions before choosing algorithms.
+### Phase 5 — Real application and deployment
+- A/B testing and an end-to-end dataset project
 
-## 4. Languages and tools
+### Phase 6 — Portfolio and career preparation
+- Portfolio, reproducible notebooks and interview preparation
 
-- **Languages:** Python and SQL.
-- **Tools:** Jupyter, pandas, NumPy, Matplotlib/Seaborn, scikit-learn, spreadsheets and Git.
+## Practical projects
+- Customer churn analysis
+- sales forecasting
+- tourism review sentiment study
 
-## 5. Step-by-step learning order
+## Six-month learning schedule
+| Month | Focus | Monthly outcome |
+|---|---|---|
+| 1 | Programming and foundations | Python, SQL and spreadsheet analysis |
+| 2 | Core role concepts | Statistics, probability and exploratory data analysis |
+| 3 | Maths / tools / model foundations | Visualisation and communicating insights |
+| 4 | Advanced techniques | Regression, classification, clustering and evaluation |
+| 5 | Real application and deployment | A/B testing and an end-to-end dataset project |
+| 6 | Portfolio and career preparation | Portfolio, reproducible notebooks and interview preparation |
 
-1. Learn descriptive statistics, probability and sampling.
-2. Practise SQL filtering, joins, grouping and subqueries.
-3. Use Python, pandas and NumPy to clean data.
-4. Explore data with charts and exploratory analysis.
-5. Learn hypothesis testing and experiment basics.
-6. Build predictive models and communicate findings with a clear report.
+## Fresher career target
+- **Target roles:** Junior Data Scientist, Associate Data Scientist, Product Data Scientist.
+- **Portfolio goal:** Complete at least two practical projects and publish source code, setup instructions, results and limitations on GitHub.
+- **Interview preparation:** Practise role fundamentals and explain the problem, approach, result and trade-offs in each project.
 
-## 6. Practical projects
+## Study routine
+- Study the topic for 60–90 minutes.
+- Spend 45–60 minutes coding or practising.
+- Write short notes and update GitHub weekly.
+- Use AI tools to understand and review code; do not skip understanding the fundamentals.
 
-- Analyse public transport, tourism or retail data and explain three useful findings.
-- Build a churn or demand prediction model and compare it with a simple baseline.
-
-For every project, add a README, screenshots or a short demo, setup instructions and a note explaining what you learned.
-
-## 7. Essential now vs. learn later
-
-**Essential for a beginner**
-Statistics, SQL, Python, data cleaning, visualisation, critical thinking and communication.
-
-**Can be learned later**
-Advanced causal inference, deep learning, big-data systems and specialised Bayesian methods.
-
-## 8. Career preparation for 2027
-
-Prepare two end-to-end case studies with a question, clean analysis, visualisations, limitations and recommendations. Practise SQL and explaining insights aloud.
-
-Before applying, compare your skills with current fresher job descriptions in your target location. Tailor your resume to the role and be ready to explain your own project decisions.
-
----
-
-[← Back to Top Technology Jobs in 2027](../README.md)
+*This is a learning guide, not a job guarantee. Compare current job descriptions before applying.*
