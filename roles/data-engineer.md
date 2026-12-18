@@ -1,58 +1,66 @@
-# Data Engineer — 2027 Learning Roadmap
+# Data Engineer — 2027 Career Roadmap
 
-[← Back to all 15 technology careers](../README.md)
+[← Back to all AI & ML careers](../README.md)
 
-<p align="center"><img src="../Images/data-engineer.svg" alt="Data Engineer" width="520"></p>
+## About this role
+- **Role:** Data Engineer
+- **What this role does:** Builds pipelines and data platforms that collect, clean, transform and deliver data.
+- **Career objective:** Make trusted data available for analytics, dashboards and machine-learning teams.
 
-> Builds reliable pipelines that collect, clean and deliver data.
+## Skills required
+- **Python**
+- **SQL**
+- **databases**
+- **ETL/ELT**
+- **data modelling**
+- **Airflow**
+- **Spark basics**
+- **cloud storage and data quality.**
 
-## 1. What is this technology?
+## Step-by-step learning roadmap
 
-A Data Engineer designs data storage and pipelines so analysts, applications and models can use trustworthy information.
+### Phase 1 — Programming and foundations
+- Python, SQL and database foundations
 
-## 2. Why is it used?
+### Phase 2 — Core role concepts
+- Relational modelling, warehouses and data lakes
 
-Organisations need clean, timely and well-organised data from many sources.
+### Phase 3 — Maths / tools / model foundations
+- ETL/ELT ingestion and transformation pipelines
 
-## 3. What should a fresher learn first?
+### Phase 4 — Advanced techniques
+- Scheduling and orchestration with Airflow concepts
 
-Learn SQL deeply, Python basics, data formats and relational database concepts.
+### Phase 5 — Real application and deployment
+- Spark basics, cloud storage and data quality
 
-## 4. Languages and tools
+### Phase 6 — Portfolio and career preparation
+- End-to-end pipeline portfolio and interview preparation
 
-- **Languages:** SQL and Python.
-- **Tools:** PostgreSQL or another SQL database, pandas, Git, workflow orchestration tools; later Spark and cloud data services.
+## Practical projects
+- Public API ingestion pipeline
+- tourism data warehouse
+- batch pipeline with quality checks
 
-## 5. Step-by-step learning order
+## Six-month learning schedule
+| Month | Focus | Monthly outcome |
+|---|---|---|
+| 1 | Programming and foundations | Python, SQL and database foundations |
+| 2 | Core role concepts | Relational modelling, warehouses and data lakes |
+| 3 | Maths / tools / model foundations | ETL/ELT ingestion and transformation pipelines |
+| 4 | Advanced techniques | Scheduling and orchestration with Airflow concepts |
+| 5 | Real application and deployment | Spark basics, cloud storage and data quality |
+| 6 | Portfolio and career preparation | End-to-end pipeline portfolio and interview preparation |
 
-1. Learn SQL tables, joins, grouping, indexes and data modelling.
-2. Use Python to read files, call APIs and transform records.
-3. Understand CSV, JSON, Parquet and data quality checks.
-4. Build batch ETL/ELT pipelines and log failures.
-5. Learn scheduling, retries, idempotency and monitoring.
-6. Explore cloud storage, warehouses and distributed processing.
+## Fresher career target
+- **Target roles:** Junior Data Engineer, ETL Developer, Analytics Engineer.
+- **Portfolio goal:** Complete at least two practical projects and publish source code, setup instructions, results and limitations on GitHub.
+- **Interview preparation:** Practise role fundamentals and explain the problem, approach, result and trade-offs in each project.
 
-## 6. Practical projects
+## Study routine
+- Study the topic for 60–90 minutes.
+- Spend 45–60 minutes coding or practising.
+- Write short notes and update GitHub weekly.
+- Use AI tools to understand and review code; do not skip understanding the fundamentals.
 
-- Create a pipeline that fetches a public dataset, cleans it and loads it into a database.
-- Add validation reports for missing, duplicate and invalid records.
-
-For every project, add a README, screenshots or a short demo, setup instructions and a note explaining what you learned.
-
-## 7. Essential now vs. learn later
-
-**Essential for a beginner**
-SQL, Python, data modelling, ETL, data quality, Git and debugging.
-
-**Can be learned later**
-Streaming platforms, advanced Spark tuning, lakehouse architecture and large-scale orchestration.
-
-## 8. Career preparation for 2027
-
-Publish a pipeline with a clear diagram, sample data, tests and failure handling. Practise SQL queries and explain data quality decisions.
-
-Before applying, compare your skills with current fresher job descriptions in your target location. Tailor your resume to the role and be ready to explain your own project decisions.
-
----
-
-[← Back to Top Technology Jobs in 2027](../README.md)
+*This is a learning guide, not a job guarantee. Compare current job descriptions before applying.*
