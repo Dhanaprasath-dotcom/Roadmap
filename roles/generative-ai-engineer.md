@@ -1,58 +1,68 @@
-# Generative AI Engineer — 2027 Learning Roadmap
+# Generative AI Engineer — 2027 Career Roadmap
 
-[← Back to all 15 technology careers](../README.md)
+[← Back to all AI & ML careers](../README.md)
 
-<p align="center"><img src="../Images/generative-ai-engineer.svg" alt="Generative AI Engineer" width="520"></p>
+## About this role
+- **Role:** Generative AI Engineer
+- **What this role does:** Builds applications using large language models and other generative AI systems.
+- **Career objective:** Create useful assistants, document search, copilots and generative workflows using existing models.
 
-> Creates applications powered by large language and generative models.
+## Skills required
+- **Python**
+- **REST APIs**
+- **LLM concepts**
+- **prompting**
+- **embeddings**
+- **vector databases**
+- **RAG**
+- **evaluation**
+- **FastAPI**
+- **security and Git.**
 
-## 1. What is this technology?
+## Step-by-step learning roadmap
 
-A Generative AI Engineer connects language, image or other generative models to useful products through APIs, prompts, retrieval and application logic.
+### Phase 1 — Programming and foundations
+- Python, JSON, HTTP and API foundations
 
-## 2. Why is it used?
+### Phase 2 — Core role concepts
+- Tokens, context windows, LLM limits and prompt structure
 
-Used for assistants, document search, content generation, summarisation and support automation.
+### Phase 3 — Maths / tools / model foundations
+- Model APIs, structured output and error handling
 
-## 3. What should a fresher learn first?
+### Phase 4 — Advanced techniques
+- Embeddings, chunking, vector search and RAG
 
-Learn Python or JavaScript, HTTP APIs, JSON, basic software development and what an LLM can and cannot do.
+### Phase 5 — Real application and deployment
+- Tool calling, workflows, guardrails, logging and cost control
 
-## 4. Languages and tools
+### Phase 6 — Portfolio and career preparation
+- Deploy, evaluate and document a complete assistant
 
-- **Languages:** Python or JavaScript; SQL basics.
-- **Tools:** API clients, Git, a model provider API, embeddings, vector search, evaluation tools; learn a framework only after understanding the basics.
+## Practical projects
+- PDF question-answering assistant
+- domain support chatbot
+- AI research assistant
 
-## 5. Step-by-step learning order
+## Six-month learning schedule
+| Month | Focus | Monthly outcome |
+|---|---|---|
+| 1 | Programming and foundations | Python, JSON, HTTP and API foundations |
+| 2 | Core role concepts | Tokens, context windows, LLM limits and prompt structure |
+| 3 | Maths / tools / model foundations | Model APIs, structured output and error handling |
+| 4 | Advanced techniques | Embeddings, chunking, vector search and RAG |
+| 5 | Real application and deployment | Tool calling, workflows, guardrails, logging and cost control |
+| 6 | Portfolio and career preparation | Deploy, evaluate and document a complete assistant |
 
-1. Learn programming, functions, JSON and REST APIs.
-2. Understand tokens, context windows, prompts and model limitations.
-3. Call a model API and handle errors, timeouts and cost.
-4. Learn embeddings and semantic similarity.
-5. Build retrieval-augmented generation (RAG) with document chunking and citations.
-6. Add evaluation, access control, logging and human review.
+## Fresher career target
+- **Target roles:** Junior Generative AI Engineer, LLM Application Developer, AI Application Engineer.
+- **Portfolio goal:** Complete at least two practical projects and publish source code, setup instructions, results and limitations on GitHub.
+- **Interview preparation:** Practise role fundamentals and explain the problem, approach, result and trade-offs in each project.
 
-## 6. Practical projects
+## Study routine
+- Study the topic for 60–90 minutes.
+- Spend 45–60 minutes coding or practising.
+- Write short notes and update GitHub weekly.
+- Use AI tools to understand and review code; do not skip understanding the fundamentals.
 
-- Build a PDF question-answering assistant that cites source passages.
-- Create a tourism information assistant that answers only from verified place data.
-
-For every project, add a README, screenshots or a short demo, setup instructions and a note explaining what you learned.
-
-## 7. Essential now vs. learn later
-
-**Essential for a beginner**
-API integration, prompt design, grounding, retrieval basics, privacy, evaluation and safe handling of user data.
-
-**Can be learned later**
-Fine-tuning, multimodal pipelines, agent orchestration and model hosting at scale.
-
-## 8. Career preparation for 2027
-
-Show a working application, architecture diagram, sample evaluations and clear cost/privacy decisions. Be ready to discuss hallucinations and how you reduce them.
-
-Before applying, compare your skills with current fresher job descriptions in your target location. Tailor your resume to the role and be ready to explain your own project decisions.
-
----
-
-[← Back to Top Technology Jobs in 2027](../README.md)
+*This is a learning guide, not a job guarantee. Compare current job descriptions before applying.*
